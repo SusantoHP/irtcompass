@@ -1,0 +1,24 @@
+citHeader("Untuk mengutip paket irtcompass dalam publikasi, gunakan:")
+bibentry(
+  bibtype = "Manual",
+  title = "{irtcompass}: Interactive Item Response Theory Analysis with Decision Support",
+  author = c(person(given = "Hari Purnomo", family = "Susanto"),
+             person(given = "Ari", family = "Setiawan"),
+             person(given = "Syarief", family = "Fajaruddin"),
+             person(given = "Mega Isvandiana", family = "Purnamasari"),
+             person(given = "Faturahman"),
+             person(given = "Mobinta", family = "Kusuma"),
+             person(given = "Johri", family = "Sabaryati")),
+  year = format(Sys.Date(), "%Y"),
+  note = paste("R package version",
+               if (length(find.package("irtcompass", quiet = TRUE)) &&
+                   !identical(find.package("irtcompass", quiet = TRUE), character(0)))
+                 as.character(utils::packageVersion("irtcompass")) else "0.1.0"),
+  organization = "STKIP PGRI Pacitan",
+  address = "Pacitan, East Java, Indonesia",
+  url = "https://github.com/haripurnomosusanto/irtcompass",
+  textVersion = paste("Susanto, H. P., Setiawan, A., Fajaruddin, S., Purnamasari, M. I., Faturahman, Kusuma, M., & Sabaryati, J. (", format(Sys.Date(), "%Y"), ").",
+                      "irtcompass: Interactive Item Response Theory Analysis with Decision",
+                      "Support. R package version 0.1.0. STKIP PGRI Pacitan.",
+                      "https://github.com/haripurnomosusanto/irtcompass")
+)
