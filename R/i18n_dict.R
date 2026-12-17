@@ -51,52 +51,54 @@ APP_TRANSLATIONS <- list(
   ),
   about_desc1 = list(
     id = paste(
-      "Memfasilitasi setiap tahapan analisis melalui kerangka teoretis, interpretasi substantif, serta rekomendasi",
-      "yang terstruktur dalam analisis Item Response Theory (IRT) untuk data respons dikotomus, politomus, dan",
-      "campuran pada model unidimensi dan multidimensi \u2014 dilengkapi pemeriksaan asumsi, analisis DIF, penskoran",
-      "berbasis profil multidimensi, serta laporan analisis terstruktur."
+      "IRTcompass menyediakan analisis Item Response Theory (IRT) untuk data respons dikotomus, politomus, dan",
+      "campuran dengan model unidimensi dan multidimensi. Estimasi parameter butir dilakukan melalui 'mirt'",
+      "(Chalmers, 2012) <doi:10.18637/jss.v048.i06> dengan prior parameter butir yang dapat dikonfigurasi, mendukung",
+      "1PL (Rasch), 2PL, 3PL, dan 4PL untuk butir dikotomus serta GRM, GPCM, dan PCM untuk butir politomus, termasuk",
+      "varian nonkompensatori PC2PL dan PC3PL."
     ),
     en = paste(
-      "Facilitates every analytical stage through a theoretical framework, substantive interpretation, and",
-      "structured recommendations for Item Response Theory (IRT) analysis of dichotomous, polytomous, and",
-      "mixed-format response data under unidimensional and multidimensional models \u2014 including assumption",
-      "checks, DIF analysis, multidimensional profile scoring, and structured analysis reports."
+      "IRTcompass provides Item Response Theory (IRT) analysis for dichotomous, polytomous, and mixed-format",
+      "response data using unidimensional and multidimensional models. Item parameters are estimated through 'mirt'",
+      "(Chalmers, 2012) <doi:10.18637/jss.v048.i06> with configurable item parameter priors, supporting 1PL (Rasch),",
+      "2PL, 3PL, and 4PL for dichotomous items and GRM, GPCM, and PCM for polytomous items, including",
+      "noncompensatory variants PC2PL and PC3PL."
     )
   ),
   about_desc2 = list(
     id = paste(
-      "Estimasi parameter butir dilakukan melalui 'mirt' (Chalmers, 2012) <doi:10.18637/jss.v048.i06>, mencakup",
-      "model 1PL (Rasch), 2PL, 3PL, dan 4PL untuk butir dikotomus serta GRM, GPCM, dan PCM untuk butir politomus,",
-      "termasuk varian nonkompensatori PC2PL dan PC3PL."
+      "Perbandingan model menggunakan kriteria informasi dan uji kecocokan M2/C2. Unidimensionalitas dinilai melalui",
+      "Minimum Average Partial (MAP), Eigenvalue Ratio (EVR), Explained Common Variance (ECV), dan indeks DETECT;",
+      "independensi lokal melalui Q3 Yen serta statistik chi-square LD."
     ),
     en = paste(
-      "Item parameters are estimated through 'mirt' (Chalmers, 2012) <doi:10.18637/jss.v048.i06>, covering",
-      "1PL (Rasch), 2PL, 3PL, and 4PL for dichotomous items and GRM, GPCM, and PCM for polytomous items,",
-      "including noncompensatory variants PC2PL and PC3PL."
+      "Model comparison uses information criteria and the M2/C2 goodness-of-fit test. Unidimensionality is assessed",
+      "via Minimum Average Partial (MAP), Eigenvalue Ratio (EVR), Explained Common Variance (ECV), and the DETECT",
+      "index, and local independence via Yen's Q3 and the LD chi-square statistic."
     )
   ),
   about_desc3 = list(
     id = paste(
-      "Aplikasi ditujukan bagi peneliti, pengembang instrumen, pengajar, dan mahasiswa yang menganalisis data IRT."
+      "Aplikasi juga menyediakan estimasi kemampuan dengan penskoran profil multidimensi, konversi skor, analisis",
+      "Differential Item Functioning (DIF) dengan butir anchor dan kendali multiplisitas, Wright map, serta peta TIF",
+      "multidimensi dan galat baku."
     ),
     en = paste(
-      "Intended for researchers, test developers, teachers, and students analysing IRT data."
+      "The application further provides ability estimation with multidimensional profile scoring, score conversion,",
+      "Differential Item Functioning (DIF) analysis with anchor items and multiplicity control, Wright maps, and",
+      "multidimensional TIF and standard error maps."
     )
   ),
   about_desc4 = list(
     id = paste(
-      "Kalibrasi dapat dijalankan dengan atau tanpa prior Bayes pada parameter butir (a, d, g, u) sesuai",
-      "kebutuhan data. Asisten interpretasi",
-      "berbantuan AI bersifat opsional: pengguna memasukkan API key miliknya sendiri, AI hanya menyusun narasi",
-      "interpretasi atas status FIT/DIF yang dihitung aplikasi, dan hasilnya perlu ditelaah pengguna sebelum dipakai;",
-      "teks AI tidak pernah mengubah perhitungan statistik."
+      "Narasi pendukung keputusan disusun dari ambang yang dapat disesuaikan pengguna; sesi analisis mendukung",
+      "simpan/muat dan autosave; laporan PDF multi-halaman tersedia untuk peneliti, pengembang instrumen, pengajar,",
+      "dan mahasiswa."
     ),
     en = paste(
-      "Calibration can be run with or without Bayesian priors on the item parameters (a, d, g, u) depending",
-      "on the data. The AI-assisted",
-      "interpretation is optional: users supply their own API key, the AI only writes interpretive narratives on",
-      "top of the FIT/DIF statuses computed by the application, and its output must be reviewed by the user",
-      "before use; AI text never alters the statistical computation."
+      "Decision support narratives are driven by user-adjustable thresholds; analysis sessions support save/restore",
+      "and auto-save; and multi-page PDF reports are available for researchers, test developers, teachers, and",
+      "students."
     )
   )
 )

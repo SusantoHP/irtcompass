@@ -24,48 +24,58 @@ Authors@R: c(person(given = "Hari Purnomo", family = "Susanto",
     email = "joyafarashy@gmail.com", role = "ctb",
     comment = c(ORCID = "0000-0002-8406-1227")))
 Description: Provides Item Response Theory (IRT) analysis for dichotomous,
-    polytomous, and mixed-format response data using unidimensional and
+    polytomous, and mixed-format response data using 'unidimensional' and
     multidimensional models. Item parameters are estimated through 'mirt'
-    (Chalmers, 2012) <doi:10.18637/jss.v048.i06>, supporting 1PL (Rasch), 2PL,
-    3PL, and 4PL for dichotomous items and GRM, GPCM, and PCM for polytomous
-    items, including noncompensatory variants PC2PL and PC3PL. Model comparison
+    (Chalmers, 2012) <doi:10.18637/jss.v048.i06> with configurable item
+    parameter priors, supporting 1PL ('Rasch'), 2PL, 3PL, and 4PL for
+    dichotomous items and 'GRM', 'GPCM', and 'PCM' for polytomous items,
+    including 'noncompensatory' variants PC2PL and PC3PL. Model comparison
     uses information criteria and the M2/C2 goodness-of-fit test.
-    Unidimensionality is assessed via Minimum Average Partial (MAP), Eigenvalue
-    Ratio (EVR), Explained Common Variance (ECV), and the DETECT index, and
-    local independence via
-    Yen's Q3 and the LD chi-square statistic. The package further provides
-    ability estimation with multidimensional profile scoring, score conversion,
-    Differential Item Functioning (DIF) analysis with anchor items and
-    multiplicity control, Wright maps, multidimensional TIF/SEM maps, decision
-    support narratives driven by user-adjustable thresholds, analysis sessions
-    with save/restore and auto-save, multi-page PDF reports, and an
-    optional AI interpretation assistant using a user-supplied API key. The
-    interface is implemented in 'shiny' (Chang et al., 2025)
-    <doi:10.32614/CRAN.package.shiny> and plots are built with 'ggplot2'
-    (Wickham, 2016) <doi:10.1007/978-3-319-24277-4>. The package targets
-    researchers, test developers, teachers, and students analysing IRT data.
+    'Unidimensionality' is assessed via Minimum Average Partial (MAP),
+    Eigenvalue Ratio ('EVR'), Explained Common Variance ('ECV'), and the
+    DETECT index, and local independence via Yen's Q3 and the 'LD'
+    chi-square statistic. The package further provides ability estimation
+    with multidimensional profile scoring, score conversion, Differential Item
+    Functioning ('DIF') analysis with anchor items and multiplicity control,
+    Wright maps, multidimensional 'TIF' and standard error maps, decision
+    support narratives driven by user-adjustable thresholds, analysis
+    sessions with save/restore and auto-save, and multi-page PDF reports for
+    researchers, test developers, teachers, and students.
 License: GPL-3
 Encoding: UTF-8
 Language: en-US
-Depends: R (>= 4.1.0)
-Imports: shiny, bslib, mirt, psych, readxl, DT, ggplot2, dplyr, tidyr,
-        writexl, shinyjs, shinyWidgets, htmltools, plotly, curl,
-        jsonlite, grid, stats, utils, graphics, grDevices
-Suggests: haven, knitr, lattice, png, sirt, testthat (>= 3.0.0)
+Depends:
+    R (>= 4.1.0)
+Imports:
+    shiny,
+    bslib,
+    mirt,
+    psych,
+    readxl,
+    DT,
+    ggplot2,
+    dplyr,
+    tidyr,
+    writexl,
+    shinyjs,
+    shinyWidgets,
+    htmltools,
+    plotly,
+    curl,
+    jsonlite,
+    grid,
+    stats,
+    utils,
+    graphics,
+    grDevices
+Suggests:
+    haven,
+    knitr,
+    lattice,
+    png,
+    sirt,
+    testthat (>= 3.0.0)
 Config/testthat/edition: 3
-URL: https://github.com/haripurnomosusanto/irtcompass
-BugReports: https://github.com/haripurnomosusanto/irtcompass/issues
+URL: https://github.com/SusantoHP/irtcompass
+BugReports: https://github.com/SusantoHP/irtcompass/issues
 RoxygenNote: 7.3.2
-NeedsCompilation: no
-Packaged: 2026-12-17 08:04:54 UTC; harip
-Author: Hari Purnomo Susanto [aut, cre] (ORCID:
-    <https://orcid.org/0000-0002-5376-1597>),
-  Ari Setiawan [ctb] (ORCID: <https://orcid.org/0000-0002-3967-0998>),
-  Syarief Fajaruddin [ctb] (ORCID:
-    <https://orcid.org/0000-0001-7993-9413>),
-  Mega Isvandiana Purnamasari [ctb] (ORCID:
-    <https://orcid.org/0009-0008-2782-8656>),
-  Faturahman [ctb] (ORCID: <https://orcid.org/0000-0001-7243-4367>),
-  Mobinta Kusuma [ctb] (ORCID: <https://orcid.org/0000-0002-5924-5075>),
-  Johri Sabaryati [ctb] (ORCID: <https://orcid.org/0000-0002-8406-1227>)
-Maintainer: Hari Purnomo Susanto <haripurnomosusanto@gmail.com>

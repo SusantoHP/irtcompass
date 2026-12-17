@@ -890,48 +890,17 @@ interp_individu_text <- function(theta, se, theta_ref = NA_real_, se_ref = NA_re
   out
 }
 
-#' Interpretasi fungsi informasi tes dengan pita presisi.
+#' Interpretasi fungsi informasi tes.
 interp_tif_text <- function(theta_grid, info_grid, cfg, l, t,
                             arah_label = NULL, nf = 1L) {
   tr <- function(x) tr_text(x, l)
   ok <- is.finite(info_grid)
   if (!any(ok)) return(tr("Informasi tes tidak dapat dihitung pada rentang ini."))
   tg <- theta_grid[ok]; ig <- info_grid[ok]
-  hi <- which(ig >= th_val(cfg, "info_tinggi"))
-  mid <- which(ig >= th_val(cfg, "info_sedang") & ig < th_val(cfg, "info_tinggi"))
-  lo <- which(ig <  th_val(cfg, "info_rendah"))
   out <- tr("Fungsi informasi tes menunjukkan presisi pengukuran pada setiap titik kemampuan; semakin tinggi informasi, semakin kecil galat pengukuran (SEM = 1/sqrt(I)).")
   out <- c(out, paste0(tr("Puncak fungsi informasi tes dicapai pada theta"), " = ", fp(tg[which.max(ig)], 2, l), ", ",
     tr("dengan informasi sebesar"), " ", fp(max(ig), 2, l), " ", tr("dan SEM pengukuran minimum sebesar"), " ",
     fp(sem_dari_info(max(ig)), 2, l), " ", tr("(SEM = 1/sqrt(I), yang bersifat asimptotik).")))
-  # Pita presisi diturunkan dari tier reliabilitas berujukan melalui
-  # identitas SEM = 1/sqrt(I): ekuivalensi reliabilitas r = 1 - 1/I.
-  band_txt <- function(I_thr, below = FALSE) {
-    I_thr <- suppressWarnings(as.numeric(I_thr))
-    if (!is.finite(I_thr) || I_thr <= 0) return("")
-    r_eq <- 1 - 1 / I_thr
-    s_eq <- sqrt(1 - r_eq)
-    if (below)
-      paste0(tr("setara reliabilitas"), " < ", fp(r_eq, 2, l), tr("; SEM > "), fp(s_eq, 2, l))
-    else
-      paste0(tr("setara reliabilitas"), " >= ", fp(r_eq, 2, l), tr("; SEM <= "), fp(s_eq, 2, l))
-  }
-  out <- c(out, paste0(tr("Wilayah presisi tinggi"), " (I >= ", fp(th_val(cfg, "info_tinggi"), 2, l),
-    if (nzchar(band_txt(th_val(cfg, "info_tinggi")))) paste0("; ", band_txt(th_val(cfg, "info_tinggi"))) else "", ") ",
-    if (length(hi)) paste0(tr("berada pada theta"), " [", fp(min(tg[hi]), 2, l), ", ", fp(max(tg[hi]), 2, l), "].")
-    else tr("tidak tercapai pada rentang ini; penyempitan fokus pengukuran atau penambahan butir yang relevan patut dipertimbangkan.")))
-  out <- c(out, paste0(tr("Wilayah presisi menengah"), " (I >= ", fp(th_val(cfg, "info_sedang"), 2, l),
-    if (nzchar(band_txt(th_val(cfg, "info_sedang")))) paste0("; ", band_txt(th_val(cfg, "info_sedang"))) else "", ") ",
-    if (length(mid)) paste0(tr("berada pada theta"), " [", fp(min(tg[mid]), 2, l), ", ", fp(max(tg[mid]), 2, l), "].")
-    else tr("tidak muncul pada rentang yang ditampilkan.")))
-  out <- c(out, paste0(tr("Wilayah presisi rendah"), " (I < ", fp(th_val(cfg, "info_rendah"), 2, l),
-    if (nzchar(band_txt(th_val(cfg, "info_rendah"), below = TRUE))) paste0("; ", band_txt(th_val(cfg, "info_rendah"), below = TRUE)) else "", ") ",
-    if (length(lo)) paste0(tr("berada pada theta"), " [", fp(min(tg[lo]), 2, l), ", ", fp(max(tg[lo]), 2, l), "]; ",
-      tr("skor pada wilayah tersebut tidak memadai untuk keputusan pada tataran individual."))
-    else tr("tidak muncul pada rentang yang ditampilkan.")))
-  out <- c(out, tr("Pemetaan pita presisi mengikuti identitas SEM = 1/sqrt(I) pada skala standar dan tier reliabilitas yang dirujuk aplikasi (Nunnally, 1978/1994; AERA/APA/NCME, 2014); ambang dapat diubah di halaman Evaluasi Model (bagian Konteks & Ambang Interpretasi)."))
-  if (!t$tebakan)
-    out <- c(out, tr("Untuk instrumen non-tes, pita presisi ini berlaku pada kontinum konstruk yang diukur, bukan pada kebenaran respons."))
   if (isTRUE(nf >= 2L) && length(arah_label) == 1L &&
       !is.na(arah_label) && nzchar(arah_label)) {
     out <- c(out, paste0(

@@ -39,12 +39,8 @@
       irtcompass:::interp_tif_text(seq(-2, 2, by = 0.5), c(0.5, 2, 5, 9, 11, 9, 5, 2,
         0.5), cfg, "id", t_tes)
     Output
-      [1] "Fungsi informasi tes menunjukkan presisi pengukuran pada setiap titik kemampuan; semakin tinggi informasi, semakin kecil galat pengukuran (SEM = 1/sqrt(I))."                                                    
-      [2] "Puncak fungsi informasi tes dicapai pada theta = 0,00, dengan informasi sebesar 11,00 dan SEM pengukuran minimum sebesar 0,30 (SEM = 1/sqrt(I), yang bersifat asimptotik)."                                      
-      [3] "Wilayah presisi tinggi (I >= 10,00; setara reliabilitas >= 0,90; SEM <= 0,32) berada pada theta [0,00, 0,00]."                                                                                                   
-      [4] "Wilayah presisi menengah (I >= 5,00; setara reliabilitas >= 0,80; SEM <= 0,45) berada pada theta [-1,00, 1,00]."                                                                                                 
-      [5] "Wilayah presisi rendah (I < 3,33; setara reliabilitas < 0,70; SEM > 0,55) berada pada theta [-2,00, 2,00]; skor pada wilayah tersebut tidak memadai untuk keputusan pada tataran individual."                    
-      [6] "Pemetaan pita presisi mengikuti identitas SEM = 1/sqrt(I) pada skala standar dan tier reliabilitas yang dirujuk aplikasi (Nunnally, 1978/1994; AERA/APA/NCME, 2014); ambang dapat diubah di halaman Konfigurasi."
+      [1] "Fungsi informasi tes menunjukkan presisi pengukuran pada setiap titik kemampuan; semakin tinggi informasi, semakin kecil galat pengukuran (SEM = 1/sqrt(I))."              
+      [2] "Puncak fungsi informasi tes dicapai pada theta = 0,00, dengan informasi sebesar 11,00 dan SEM pengukuran minimum sebesar 0,30 (SEM = 1/sqrt(I), yang bersifat asimptotik)."
 
 # butir dikotomus: teks per butir
 

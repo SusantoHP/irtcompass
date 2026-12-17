@@ -17,6 +17,7 @@
 #' @export
 #' @examples
 #' \dontrun{
+#' irtcompass()
 #' run_app()
 #' }
 run_app <- function(port = NULL, launch.browser = interactive()) {
@@ -37,5 +38,11 @@ run_app <- function(port = NULL, launch.browser = interactive()) {
   if (!is.null(port)) args$port <- port
   do.call(shiny::runApp, args)
   invisible(NULL)
+}
+
+#' @rdname run_app
+#' @export
+irtcompass <- function(port = NULL, launch.browser = interactive()) {
+  run_app(port = port, launch.browser = launch.browser)
 }
 

@@ -2,9 +2,12 @@
 % Please edit documentation in R/run_app.R
 \name{run_app}
 \alias{run_app}
+\alias{irtcompass}
 \title{Menjalankan aplikasi IRTcompass}
 \usage{
 run_app(port = NULL, launch.browser = interactive())
+
+irtcompass(port = NULL, launch.browser = interactive())
 }
 \arguments{
 \item{port}{Port server Shiny; NULL memakai port acak.}
@@ -19,6 +22,7 @@ interpretasi opsional). Seluruh dependensi dilampirkan otomatis.
 }
 \examples{
 \dontrun{
+irtcompass()
 run_app()
 }
 }

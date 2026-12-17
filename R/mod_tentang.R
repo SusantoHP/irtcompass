@@ -414,7 +414,7 @@ mod_tentang_ui <- function(id) {
                 "Faturahman, Kusuma, M., & Sabaryati, J. (", format(Sys.Date(), "%Y"),
                 "). irtcompass: Interactive Item Response Theory Analysis with ",
                 "Decision Support (Version ", irt_version, ") [R package]. ",
-                "STKIP PGRI Pacitan. https://github.com/haripurnomosusanto/irtcompass"
+                "STKIP PGRI Pacitan. https://github.com/SusantoHP/irtcompass"
               )
             ),
             pre(

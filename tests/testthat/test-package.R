@@ -2,12 +2,13 @@ test_that("seluruh berkas R paket dapat diparse", {
   rdir <- system.file("R", package = "irtcompass")
   skip_if(!nzchar(rdir))
   for (f in list.files(rdir, pattern = "[.]R$", full.names = TRUE)) {
-    expect_no_error(parse(f), info = basename(f))
+    expect_no_error(parse(f))
   }
 })
 
-test_that("run_app terekspor", {
+test_that("run_app dan irtcompass terekspor", {
   expect_true(exists("run_app", where = asNamespace("irtcompass")))
+  expect_true(exists("irtcompass", where = asNamespace("irtcompass")))
 })
 
 test_that("aset aplikasi lengkap", {

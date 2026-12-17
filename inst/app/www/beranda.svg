@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 900" width="1320" height="900" role="img" aria-label="Tampilan halaman awal aplikasi IRTcompass (mode gelap)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10172a"/>
+      <stop offset="100%" stop-color="#0b111f"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="55%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="identityGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2747"/>
+      <stop offset="55%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="tagGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e2a4a"/>
+      <stop offset="100%" stop-color="#123040"/>
+    </linearGradient>
+    <linearGradient id="hexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b2a"/>
+      <stop offset="55%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="55%" stop-color="#3a7bd5"/>
+      <stop offset="100%" stop-color="#00d2ff"/>
+    </linearGradient>
+    <linearGradient id="icIrt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="icDss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="icViz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="icSesi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b2340"/>
+      <stop offset="50%" stop-color="#1b2142"/>
+      <stop offset="100%" stop-color="#132d3d"/>
+    </linearGradient>
+    <linearGradient id="stepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d2949"/>
+      <stop offset="100%" stop-color="#153140"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="logoGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1320" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Navbar -->
+  <rect x="0" y="0" width="1320" height="62" fill="#0d1220"/>
+  <line x1="0" y1="62" x2="1320" y2="62" stroke="#1e2a44"/>
+  <g transform="translate(28, 13)">
+    <polygon points="18,0 34,9 34,27 18,36 2,27 2,9" fill="url(#hexGrad)" stroke="url(#ringGrad)" stroke-width="1.8"/>
+    <polygon points="18,8 20.5,16 18,14.5 15.5,16" fill="#ff4757"/>
+    <polygon points="18,28 20.5,20 18,21.5 15.5,20" fill="#e2e8f0"/>
+    <circle cx="18" cy="18" r="2.2" fill="#00d2ff"/>
+  </g>
+  <text x="78" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc" letter-spacing="-0.3">IRTcompass</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94a3b8">
+    <rect x="196" y="18" width="74" height="26" rx="13" fill="#6366F1"/>
+    <text x="233" y="35" text-anchor="middle" fill="#ffffff" font-weight="700">Beranda</text>
+    <text x="300" y="35">Input Data</text>
+    <text x="378" y="35">Configuration</text>
+    <text x="476" y="35">Model Selection</text>
+    <text x="584" y="35">Results</text>
+    <text x="642" y="35">Scoring</text>
+    <text x="702" y="35">DIF</text>
+    <text x="742" y="35">References</text>
+    <text x="816" y="35">About</text>
+  </g>
+  <circle cx="1286" cy="31" r="3.5" fill="#10B981"/>
+  <text x="1274" y="35" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#64748b">Shiny App</text>
+
+  <!-- ROW 1: Identity card -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="86" width="466" height="334" rx="16" fill="url(#identityGrad)" stroke="#2b3a5c"/>
+  </g>
+  <!-- Logo badge -->
+  <g transform="translate(54, 104)">
+    <rect width="78" height="78" rx="18" fill="#101a30" stroke="#334a7a"/>
+    <polygon points="39,10 60,22 60,56 39,68 18,56 18,22" fill="url(#hexGrad)" stroke="url(#ringGrad)" stroke-width="2.2" filter="url(#logoGlow)"/>
+    <circle cx="39" cy="39" r="15" fill="none" stroke="#00d2ff" stroke-width="1" opacity="0.55"/>
+    <polygon points="39,21 44,39 39,36 34,39" fill="#ff4757"/>
+    <polygon points="39,57 44,39 39,42 34,39" fill="#e2e8f0"/>
+    <circle cx="39" cy="39" r="2.6" fill="#00d2ff"/>
+  </g>
+  <text x="148" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#f8fafc" letter-spacing="-0.7">IRTcompass</text>
+  <rect x="318" y="110" width="56" height="23" rx="11.5" fill="#232c55" stroke="#3f4fa0"/>
+  <text x="346" y="125.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#a5b4fc">v0.1.0</text>
+  <text x="148" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Interactive Item Response Theory Analysis</text>
+  <text x="148" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">with Decision Support</text>
+
+  <rect x="54" y="198" width="422" height="36" rx="11" fill="url(#tagGrad)" stroke="#334a7a"/>
+  <text x="66" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-style="italic" fill="#cbd5e1">Comprehensive, Practical, and Intelligent IRT Analysis</text>
+
+  <!-- Identity meta -->
+  <g>
+    <rect x="54" y="248" width="26" height="26" rx="8" fill="#1c2a4d"/>
+    <circle cx="67" cy="257" r="3.2" fill="none" stroke="#a5b4fc" stroke-width="1.4"/>
+    <path d="M61 268 C61 263 73 263 73 268" fill="none" stroke="#a5b4fc" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="90" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700" fill="#8fa0bf" letter-spacing="0.6">DEVELOPED BY</text>
+    <text x="90" y="269" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#e2e8f0">Hari Purnomo Susanto, Ari Setiawan, Syarief Fajaruddin,</text>
+    <text x="90" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#e2e8f0">Mega Isvandiana Purnamasari, Faturahman, Mobinta Kusuma, Johri Sabaryati</text>
+
+    <rect x="54" y="296" width="26" height="26" rx="8" fill="#1c2a4d"/>
+    <rect x="61" y="303" width="12" height="9" rx="1.5" fill="none" stroke="#a5b4fc" stroke-width="1.3"/>
+    <path d="M61.5 304 L67 308.5 L72.5 304" fill="none" stroke="#a5b4fc" stroke-width="1.3"/>
+    <text x="90" y="303" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700" fill="#8fa0bf" letter-spacing="0.6">CONTACT</text>
+    <text x="90" y="317" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#cbd5e1">haripurnomosusanto@gmail.com</text>
+
+    <rect x="54" y="340" width="26" height="26" rx="8" fill="#1c2a4d"/>
+    <path d="M67 344 L76 348 V356 C76 362 67 365 67 365 C67 365 58 362 58 356 V348 Z" fill="none" stroke="#a5b4fc" stroke-width="1.4"/>
+    <path d="M63 354 L66 357 L71.5 350" fill="none" stroke="#a5b4fc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="90" y="347" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700" fill="#8fa0bf" letter-spacing="0.6">LICENSE</text>
+    <text x="90" y="361" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#a5b4fc">GPL-3</text>
+  </g>
+
+  <!-- ROW 1: About card -->
+  <g filter="url(#cardShadow)">
+    <rect x="514" y="86" width="774" height="334" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <rect x="536" y="106" width="32" height="32" rx="10" fill="url(#icIrt)"/>
+  <circle cx="552" cy="122" r="9" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <circle cx="552" cy="117.5" r="1.4" fill="#ffffff"/>
+  <rect x="551" y="120.5" width="2" height="6.5" rx="1" fill="#ffffff"/>
+  <text x="578" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">About the Application</text>
+  <line x1="536" y1="148" x2="1266" y2="148" stroke="#2d3a56"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#cbd5e1">
+    <text x="536" y="170">IRTcompass provides Item Response Theory (IRT) analysis for dichotomous, polytomous, and mixed-format response</text>
+    <text x="536" y="186">data using unidimensional and multidimensional models. Item parameters are estimated through 'mirt' (Chalmers,</text>
+    <text x="536" y="202">2012) &lt;doi:10.18637/jss.v048.i06&gt; with configurable item parameter priors, supporting 1PL (Rasch), 2PL, 3PL,</text>
+    <text x="536" y="218">and 4PL for dichotomous items and GRM, GPCM, and PCM for polytomous items, including noncompensatory</text>
+    <text x="536" y="234">variants PC2PL and PC3PL.</text>
+
+    <text x="536" y="258">Model comparison uses information criteria and the M2/C2 goodness-of-fit test. Unidimensionality is assessed via</text>
+    <text x="536" y="274">Minimum Average Partial (MAP), Eigenvalue Ratio (EVR), Explained Common Variance (ECV), and the DETECT index,</text>
+    <text x="536" y="290">and local independence via Yen's Q3 and the LD chi-square statistic.</text>
+
+    <text x="536" y="314">The application further provides ability estimation with multidimensional profile scoring, score conversion,</text>
+    <text x="536" y="330">Differential Item Functioning (DIF) analysis with anchor items and multiplicity control, Wright maps, and</text>
+    <text x="536" y="346">multidimensional TIF and standard error maps.</text>
+
+    <text x="536" y="370">Decision support narratives are driven by user-adjustable thresholds; analysis sessions support save/restore and</text>
+    <text x="536" y="386">auto-save; and multi-page PDF reports are available for researchers, test developers, teachers, and students.</text>
+  </g>
+
+  <!-- ROW 2: capability cards -->
+  <!-- Card 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="436" width="302" height="214" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <rect x="50" y="452" width="28" height="28" rx="9" fill="url(#icIrt)"/>
+  <path d="M58 460 L70 460 M58 466 L70 466 M58 472 L66 472" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="88" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Comprehensive IRT Analysis</text>
+  <line x1="50" y1="490" x2="316" y2="490" stroke="#2d3a56"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.4" fill="#cbd5e1">
+    <g>
+      <circle cx="61" cy="507" r="7" fill="#10B981"/><path d="M57.5 507 L60 509.5 L64.5 504.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="510">Unidimensional &amp; multidimensional IRT</text>
+      <circle cx="61" cy="529" r="7" fill="#10B981"/><path d="M57.5 529 L60 531.5 L64.5 526.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="532">Dichotomous (1PL-4PL) &amp; polytomous (GRM, GPCM, PCM)</text>
+      <circle cx="61" cy="551" r="7" fill="#10B981"/><path d="M57.5 551 L60 553.5 L64.5 548.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="554">Mixed-format &amp; noncompensatory variants</text>
+      <circle cx="61" cy="573" r="7" fill="#10B981"/><path d="M57.5 573 L60 575.5 L64.5 570.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="576">Configurable Bayesian priors on item parameters</text>
+      <circle cx="61" cy="595" r="7" fill="#10B981"/><path d="M57.5 595 L60 597.5 L64.5 592.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="74" y="598">Model fit M2/C2 and fit indices</text>
+    </g>
+  </g>
+  <line x1="50" y1="618" x2="316" y2="618" stroke="#33415c" stroke-dasharray="4 4"/>
+  <text x="50" y="636" font-family="Segoe UI, Arial, sans-serif" font-size="8.6" font-style="italic" fill="#8fa0bf">All models can be run with or without prior parameters.</text>
+
+  <!-- Card 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="350" y="436" width="302" height="214" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <rect x="368" y="452" width="28" height="28" rx="9" fill="url(#icDss)"/>
+  <path d="M376 460 H388 M376 466 H388 M376 472 H388" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="380" cy="460" r="1.8" fill="#ffffff"/><circle cx="384" cy="466" r="1.8" fill="#ffffff"/><circle cx="380" cy="472" r="1.8" fill="#ffffff"/>
+  <text x="406" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Decision Support &amp; Diagnostics</text>
+  <line x1="368" y1="490" x2="634" y2="490" stroke="#2d3a56"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.4" fill="#cbd5e1">
+    <circle cx="379" cy="507" r="7" fill="#10B981"/><path d="M375.5 507 L378 509.5 L382.5 504.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="510">Automated model comparison (AIC, BIC, SABIC, HQ)</text>
+    <circle cx="379" cy="529" r="7" fill="#10B981"/><path d="M375.5 529 L378 531.5 L382.5 526.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="532">Unidimensionality &amp; local independence (Q3, LD)</text>
+    <circle cx="379" cy="551" r="7" fill="#10B981"/><path d="M375.5 551 L378 553.5 L382.5 548.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="554">Assumption checks: MAP, EVR, ECV, DETECT</text>
+    <circle cx="379" cy="573" r="7" fill="#10B981"/><path d="M375.5 573 L378 575.5 L382.5 570.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="576">Ability scoring (EAP, MAP, ML, WLE) &amp; reliability</text>
+    <circle cx="379" cy="595" r="7" fill="#10B981"/><path d="M375.5 595 L378 597.5 L382.5 592.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="598">DIF analysis with anchor items &amp; multiplicity control</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="668" y="436" width="302" height="214" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <rect x="686" y="452" width="28" height="28" rx="9" fill="url(#icViz)"/>
+  <path d="M692 472 L698 464 L704 467 L709 459" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="692" cy="472" r="1.6" fill="#ffffff"/><circle cx="709" cy="459" r="1.6" fill="#ffffff"/>
+  <text x="724" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Visualization &amp; Reporting</text>
+  <line x1="686" y1="490" x2="952" y2="490" stroke="#2d3a56"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.4" fill="#cbd5e1">
+    <circle cx="697" cy="507" r="7" fill="#10B981"/><path d="M693.5 507 L696 509.5 L700.5 504.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="710" y="510">ICC, IIF, TIF &amp; standard error curves</text>
+    <circle cx="697" cy="529" r="7" fill="#10B981"/><path d="M693.5 529 L696 531.5 L700.5 526.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="710" y="532">Wright map &amp; multidimensional TIF/SEM maps</text>
+    <circle cx="697" cy="551" r="7" fill="#10B981"/><path d="M693.5 551 L696 553.5 L700.5 548.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="710" y="554">Interactive 2D / 3D surfaces &amp; DIF plots</text>
+    <circle cx="697" cy="573" r="7" fill="#10B981"/><path d="M693.5 573 L696 575.5 L700.5 570.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="710" y="576">Automated narrative interpretations</text>
+    <circle cx="697" cy="595" r="7" fill="#10B981"/><path d="M693.5 595 L696 597.5 L700.5 592.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="710" y="598">Multi-page PDF reports &amp; Excel / HTML export</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g filter="url(#cardShadow)">
+    <rect x="986" y="436" width="302" height="214" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <rect x="1004" y="452" width="28" height="28" rx="9" fill="url(#icSesi)"/>
+  <path d="M1012 460 H1024 V472 H1012 Z M1015 464 H1021 M1015 468 H1021" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1042" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Sessions &amp; AI Assistant</text>
+  <line x1="1004" y1="490" x2="1270" y2="490" stroke="#2d3a56"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9.4" fill="#cbd5e1">
+    <circle cx="1015" cy="507" r="7" fill="#10B981"/><path d="M1011.5 507 L1014 509.5 L1018.5 504.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1028" y="510">Save &amp; load analysis sessions (.rds)</text>
+    <circle cx="1015" cy="529" r="7" fill="#10B981"/><path d="M1011.5 529 L1014 531.5 L1018.5 526.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1028" y="532">Auto-save at analysis milestones</text>
+    <circle cx="1015" cy="551" r="7" fill="#10B981"/><path d="M1011.5 551 L1014 553.5 L1018.5 548.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1028" y="554">Optional AI interpretation &amp; chat</text>
+    <circle cx="1015" cy="573" r="7" fill="#10B981"/><path d="M1011.5 573 L1014 575.5 L1018.5 570.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1028" y="576">User-supplied API key; AI never alters statistics</text>
+    <circle cx="1015" cy="595" r="7" fill="#10B981"/><path d="M1011.5 595 L1014 597.5 L1018.5 592.5" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1028" y="598">References page for all sources used</text>
+  </g>
+
+  <!-- ROW 3: Workflow -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="666" width="1256" height="62" rx="16" fill="#16213e" stroke="#2b3a5c"/>
+  </g>
+  <g transform="translate(54, 685)">
+    <path d="M2 15 L8 2 L14 15 M2 15 L14 15" fill="none" stroke="#a5b4fc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="8" cy="2" r="2" fill="#a5b4fc"/><circle cx="8" cy="15" r="2" fill="#a5b4fc"/>
+  </g>
+  <text x="78" y="703" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Analysis Workflow</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#dbe4f0">
+    <!-- step 1 -->
+    <rect x="242" y="680" width="160" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="262" cy="697" r="10" fill="url(#icIrt)"/><text x="262" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">1</text>
+    <text x="278" y="701">Data Input</text>
+    <text x="408" y="701" fill="#64748b">&#8250;</text>
+    <!-- step 2 -->
+    <rect x="422" y="680" width="160" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="442" cy="697" r="10" fill="url(#icIrt)"/><text x="442" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">2</text>
+    <text x="458" y="701">Configuration</text>
+    <text x="588" y="701" fill="#64748b">&#8250;</text>
+    <!-- step 3 -->
+    <rect x="602" y="680" width="160" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="622" cy="697" r="10" fill="url(#icIrt)"/><text x="622" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">3</text>
+    <text x="638" y="701">Model Selection</text>
+    <text x="768" y="701" fill="#64748b">&#8250;</text>
+    <!-- step 4 -->
+    <rect x="782" y="680" width="160" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="802" cy="697" r="10" fill="url(#icIrt)"/><text x="802" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">4</text>
+    <text x="818" y="701">Results</text>
+    <text x="948" y="701" fill="#64748b">&#8250;</text>
+    <!-- step 5 -->
+    <rect x="962" y="680" width="150" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="982" cy="697" r="10" fill="url(#icIrt)"/><text x="982" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">5</text>
+    <text x="998" y="701">Scoring</text>
+    <text x="1118" y="701" fill="#64748b">&#8250;</text>
+    <!-- step 6 -->
+    <rect x="1132" y="680" width="142" height="34" rx="17" fill="url(#stepGrad)" stroke="#334a7a"/>
+    <circle cx="1152" cy="697" r="10" fill="url(#icIrt)"/><text x="1152" y="701" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">6</text>
+    <text x="1168" y="701">DIF Analysis</text>
+  </g>
+
+  <!-- ROW 4: Language + Start -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="744" width="1256" height="76" rx="16" fill="url(#barGrad)" stroke="#2b3a5c"/>
+  </g>
+  <g transform="translate(54, 768)">
+    <circle cx="14" cy="14" r="12" fill="#1c2a4d"/>
+    <circle cx="14" cy="14" r="7.5" fill="none" stroke="#a5b4fc" stroke-width="1.4"/>
+    <ellipse cx="14" cy="14" rx="3.4" ry="7.5" fill="none" stroke="#a5b4fc" stroke-width="1.2"/>
+    <path d="M7 14 H21 M8.5 10.5 H19.5 M8.5 17.5 H19.5" fill="none" stroke="#a5b4fc" stroke-width="1" opacity="0.8"/>
+  </g>
+  <text x="90" y="790" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">Select Language:</text>
+  <rect x="208" y="766" width="96" height="34" rx="11" fill="#6366F1"/>
+  <text x="256" y="788" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">English</text>
+  <rect x="312" y="766" width="142" height="34" rx="11" fill="#1e293b" stroke="#475569"/>
+  <text x="383" y="788" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Bahasa Indonesia</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="1062" y="760" width="206" height="44" rx="12" fill="url(#brandGrad)"/>
+  </g>
+  <polygon points="1092,774 1104,782 1092,790" fill="#ffffff"/>
+  <text x="1116" y="787.5" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Get Started</text>
+
+  <!-- Footer -->
+  <text x="660" y="862" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#64748b">IRTcompass v0.1.0  &#183;  GPL-3  &#183;  github.com/SusantoHP/irtcompass</text>
+</svg>

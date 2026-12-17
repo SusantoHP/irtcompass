@@ -16,9 +16,9 @@ bibentry(
                  as.character(utils::packageVersion("irtcompass")) else "0.1.0"),
   organization = "STKIP PGRI Pacitan",
   address = "Pacitan, East Java, Indonesia",
-  url = "https://github.com/haripurnomosusanto/irtcompass",
+  url = "https://github.com/SusantoHP/irtcompass",
   textVersion = paste("Susanto, H. P., Setiawan, A., Fajaruddin, S., Purnamasari, M. I., Faturahman, Kusuma, M., & Sabaryati, J. (", format(Sys.Date(), "%Y"), ").",
                       "irtcompass: Interactive Item Response Theory Analysis with Decision",
                       "Support. R package version 0.1.0. STKIP PGRI Pacitan.",
-                      "https://github.com/haripurnomosusanto/irtcompass")
+                      "https://github.com/SusantoHP/irtcompass")
 )

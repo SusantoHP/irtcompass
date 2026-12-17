@@ -1,4 +1,5 @@
 export(run_app)
+export(irtcompass)
 importFrom("graphics", "abline", "barplot", "hist", "legend", "mtext",
            "par", "plot.new", "text")
 importFrom("jsonlite", "base64_enc")

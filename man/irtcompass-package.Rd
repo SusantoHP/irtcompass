@@ -1,6 +1,5 @@
 \name{irtcompass-package}
 \alias{irtcompass-package}
-\alias{irtcompass}
 \title{Interactive Item Response Theory Analysis with Decision Support}
 \description{
 Provides Item Response Theory (IRT) analysis for dichotomous, polytomous,
@@ -11,8 +10,8 @@ an optional AI interpretation assistant.
 \seealso{
 Useful links:
 \itemize{
-\item \url{https://github.com/haripurnomosusanto/irtcompass}
-\item Report bugs at \url{https://github.com/haripurnomosusanto/irtcompass/issues}
+\item \url{https://github.com/SusantoHP/irtcompass}
+\item Report bugs at \url{https://github.com/SusantoHP/irtcompass/issues}
 }
 }
 \author{
